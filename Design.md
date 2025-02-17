@@ -1,1 +1,90 @@
-d
+# Design Page: Recreation of the Original Mario Game
+
+## Narrative Structure
+In this reimagined version of the original *Super Mario Bros.*, players will follow the storyline of Mario's journey to rescue Princess Peach, who has been kidnapped by the villainous Bowser. The narrative is structured around Mario's traversal through various themed worlds, each with multiple levels filled with challenges and enemies. The story unfolds as Mario ventures through each world, fighting enemies, overcoming obstacles, and collecting power-ups in a race to reach the castle where Princess Peach is held captive.
+
+### Background Storyline:
+The game takes place in the Mushroom Kingdom, a peaceful land that is suddenly thrown into chaos when Bowser and his minions invade and capture Princess Peach. Mario, the kingdom's brave plumber, takes it upon himself to rescue the princess. Each world consists of several levels, culminating in a confrontation with one of Bowser's minions or a major boss. At the end of the game, Mario confronts Bowser in a climactic battle, aiming to free Princess Peach and restore peace to the kingdom.
+
+## Analysis of Each Level
+The levels in this game are designed to be progressively more challenging, with each new world introducing new obstacles, enemies, and mechanics. Below is a breakdown of each key level feature:
+
+### Difficulty:
+- **Early Levels (World 1-1, 1-2, etc.):** These levels serve as the introduction to the game, focusing on basic mechanics like jumping, running, and collecting coins. Difficulty is low, with few obstacles or enemies. Players are encouraged to learn how the game works.
+- **Mid Levels (World 2, 3, 4):** As the game progresses, difficulty increases. The player faces more complex platforming challenges, including moving platforms, pits, and tougher enemies. Hidden areas with extra lives and power-ups begin to appear.
+- **Late Levels (World 5 and beyond):** Levels here are designed to be more punishing, with precise platforming, fast-moving enemies, and tricky jumps. Boss fights become more complex, requiring multiple hits or specific strategies to defeat.
+
+### Items/Power-ups/Enemies/Bosses:
+- **Items/Power-ups:**
+  - **Mushroom:** Grants the player an extra hit point, making Mario grow larger.
+  - **Fire Flower:** Enables Mario to shoot fireballs to attack enemies.
+  - **Star:** Grants invincibility for a limited time.
+  - **Coins:** Collecting 100 coins gives the player an extra life.
+  
+- **Enemies:**
+  - **Goomba:** Simple enemy that moves forward and can be jumped on.
+  - **Koopa Troopa:** Moves in a pattern and can be jumped on or attacked with fireballs.
+  - **Piranha Plant:** Pops up from pipes and damages Mario on contact.
+  - **Bullet Bill:** Shoots across the screen and must be avoided or destroyed.
+  
+- **Bosses:**
+  - **Bowser Jr.:** Appears in multiple worlds, with increasing difficulty in each encounter.
+  - **Bowser:** The final boss, who Mario must defeat by avoiding fireballs and jumping over pits.
+
+### Collision Layout:
+Each level is designed with specific collisions in mind:
+- **Ground Platforms:** Mario can walk or jump on solid ground. These platforms often contain hidden blocks that reward players with power-ups.
+- **Pipes:** Some pipes act as entrances to secret areas or sub-levels. Mario can enter certain pipes to access hidden zones or shortcuts.
+- **Ceilings/ Walls:** Mario's movement is restricted by walls and ceilings, which also influence jumping dynamics. For example, a ceiling will stop a jump mid-air.
+- **Enemies:** Enemies collide with Mario on contact, causing him to lose a life or revert to his smaller form.
+
+## Gameplay
+The gameplay of this recreation is designed to be faithful to the original *Super Mario Bros.* while introducing some subtle improvements. Here’s an overview of the key mechanics:
+
+### Core Mechanics:
+- **Movement:** The player can control Mario’s movement using either the keyboard or a gamepad. Mario moves left and right across the screen, jumps, and interacts with various objects in the environment.
+- **Jumping:** Jumping is a central mechanic. Players can control how high or far Mario jumps depending on how long the jump button is held. Different enemies and platforms require different jumping tactics.
+- **Power-ups:** Power-ups appear in blocks that Mario can hit from below, making them fall. Collecting certain items grants Mario enhanced abilities (like shooting fireballs).
+  
+### Events and Actions:
+- **Player Character Events:**
+  - **Jump Event:** When the player presses the jump button, Mario performs a jump. The jump height is proportional to how long the button is pressed.
+  - **Power-up Collection:** When Mario touches a power-up block, it is released and Mario automatically collects it.
+  - **Enemy Collision:** If Mario collides with an enemy, depending on the enemy, Mario either defeats it (if jumping on it) or loses a life (if touching it directly).
+  
+- **Non-Player Characters (NPCs) Events:**
+  - **Goomba/Koopa Troopa Movement:** These enemies follow a predetermined path and react when Mario is nearby. If Mario jumps on them, they are defeated.
+  - **Boss Events:** Bosses have unique attack patterns and phases that trigger based on Mario’s actions (e.g., Bowser shooting fireballs when Mario gets too close).
+  
+- **Environmental Events:**
+  - **Hidden Block Event:** A block may contain coins or power-ups. Players can interact with it by jumping beneath it.
+  - **Pipe Interaction:** When Mario approaches a pipe and presses the down button, he enters it to access a secret or sub-level.
+
+### Objects to Define:
+- **Player Characters:** Mario, his forms (small Mario, big Mario, Fire Mario).
+- **Non-Player Characters:** Goombas, Koopa Troopas, Piranha Plants, Bullet Bills, Bowser, Bowser Jr.
+- **Room Objects:** Platforms, blocks (question and brick), pipes, doors, and stairways.
+- **Scoring/Health Objects:** Coins, power-ups, extra lives, and damage events.
+- **Controller Objects:** Movement controls (left, right, jump), power-up collection, enemy defeat interactions.
+
+## Controls
+The player can use the following control scheme to interact with the game:
+
+### Keyboard Controls:
+- **Arrow Keys (Left/Right):** Move Mario left or right.
+- **Spacebar:** Make Mario jump.
+- **Down Arrow:** Enter pipes or crouch.
+- **Enter:** Pause the game and open the game menu.
+  
+### Gamepad Controls:
+- **Left Stick (Left/Right):** Move Mario left or right.
+- **A Button (on most controllers):** Make Mario jump.
+- **B Button (on most controllers):** Enter pipes or crouch.
+- **Start Button:** Pause the game.
+
+### Relating User Actions:
+- Pressing the arrow keys or moving the left stick will trigger movement in the game. This is tied to Mario’s position and the collision events with platforms or walls.
+- Pressing the jump button makes Mario jump, and holding the jump button controls the jump height.
+- Collecting items, interacting with pipes, or defeating enemies are all triggered by specific player actions, with animations and sounds accompanying the events.
+
+With this design, we’ve ensured that gameplay remains simple yet engaging, with room for difficulty progression and strategic interaction with the environment and enemies.
