@@ -12,8 +12,8 @@
 - Yaqi Zheng, @yaqizheng7, Programmer
 
 ## Sections
-- [GeneralAnalysis](https://github.com/mcgrac/Project-1/wiki/Design)
+- [GeneralAnalysis](https://github.com/mcgrac/Project-1/wiki/General-Analysis)
 - [Design](https://github.com/mcgrac/Project-1/wiki/Design)
-- UI
-- Audio
-- Art
+- [UI](https://github.com/mcgrac/Project-1/wiki/UI)
+- [Audio](https://github.com/mcgrac/Project-1/wiki/Audio)
+- [Art](https://github.com/mcgrac/Project-1/wiki/Art)
