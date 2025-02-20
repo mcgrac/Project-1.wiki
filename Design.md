@@ -37,7 +37,7 @@ The levels in this game are designed to be progressively more challenging, with 
   - **Spiny:** They are the creatures spawned by Lakitu. They're covered in spikes and can be killed with projectiles or a star.
 
   
-- **Bosses:**
+- ## **Bosses:**
   - **Bowser Jr.:** Appears in multiple worlds, with increasing difficulty in each encounter.
   - **Bowser:** The final boss, who Mario must defeat by avoiding fireballs and jumping over pits.
 
