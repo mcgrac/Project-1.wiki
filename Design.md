@@ -30,6 +30,15 @@ The levels in this game are designed to be progressively more challenging, with 
   - **Bullet Bill:** Shoots across the screen and must be avoided or destroyed.
 
 ![](https://static.wikia.nocookie.net/smbhacksw256/images/f/f6/GoombaSMB.png/revision/latest?cb=20121229114509) ![](https://static.wikia.nocookie.net/smbhacksw256/images/2/29/Koopa.png/revision/latest?cb=20130102142142) ![](https://static.wikia.nocookie.net/mariomaker/images/e/e1/Output.bfres_M1_Lyt_P_Pakkun_00.png/revision/latest/thumbnail/width/360/height/450?cb=20191219111459)
+
+  - **Hammer Brothers:** They are turtles similar to Koopa but they wear armors and they jump around the screen throwing hammers. They usually come in pairs and they follow a pattern just like Koopas. 
+  - **Lakitu:** They look like Koopas too, but they wear glasses and ride a cloud around. They will throw little round spiky creatures that will also walk around and damage the player.
+
+  - **Spiny:** They are the creatures spawned by Lakitu. They're covered in spikes and can be killed with projectiles or a star.
+
+![](https://elmariodelocho.wordpress.com/wp-content/uploads/2016/12/7-4-5-hammer-brother.png) ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4a9Gqp_uJenn_x3nQPH58mepjwZ8VDCJznw&s) ![](https://pm1.aminoapps.com/6546/c3763ad3f9f14b70fa60430418bbe7ac86518fbd_hq.jpg)
+
+
   
 - **Bosses:**
   - **Bowser Jr.:** Appears in multiple worlds, with increasing difficulty in each encounter.
