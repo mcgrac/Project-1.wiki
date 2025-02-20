@@ -1,13 +1,13 @@
-# Design Page: Recreation of the Original Mario Game
+# Design of Mario Bros 1 (Nes):
 
 ## Narrative Structure
-In the original *Super Mario Bros 1.*, just in like many other games from the saga, players will follow the storyline of Mario's journey to rescue Princess Peach, who has been kidnapped by the villainous Bowser. The narrative is structured around Mario's traversal through various themed worlds, each with multiple levels old platformer styled, and full of enemies that have become classics of the franchise (goomba, troopa, bullet bill...). The story unfolds as Mario ventures through each world, fighting enemies, overcoming obstacles, and collecting power-ups in a race to reach the castle where Princess Peach is held captive, ending each level in the iconic flag scene.
+In the original *Super Mario Bros 1*, just in like many other games from the saga, players will follow the storyline of Mario's journey to rescue Princess Peach, who has been kidnapped by the villainous Bowser. The narrative is structured around Mario's traversal through various themed worlds, each with multiple levels old platformer styled, and full of enemies that have become classics of the franchise (goomba, troopa, bullet bill...). The story unfolds as Mario ventures through each world, fighting enemies, overcoming obstacles, and collecting power-ups in a race to reach the castle where Princess Peach is held captive, ending each level in the iconic flag scene.
 
 ### Background Storyline:
-The game takes place in the Mushroom Kingdom, a peaceful land that is suddenly thrown into chaos when Bowser and his minions invade and capture Princess Peach. Mario, the kingdom's brave plumber, takes it upon himself to rescue the princess. Each world consists of several levels, culminating in a confrontation with one of Bowser's minions or a major boss. At the end of the game, Mario confronts Bowser in a climactic battle, aiming to free Princess Peach and restore peace to the kingdom.
+The game takes place in the Mushroom Kingdom, a peaceful land that is suddenly thrown into chaos when Bowser and his minions invade and capture Princess Peach. Mario, our main character, hero and also the kingdom's plumber, tries relentlessly to save the princess. Each world consists of several levels, culminating in a confrontation with one of Bowser's minions or a major boss. At the end of the game, Mario confronts Bowser in a climactic battle, aiming to free Princess Peach and restore peace to the kingdom.
 
 ## Analysis of Each Level
-The levels in this game are designed to be progressively more challenging, with each new world introducing new obstacles, enemies, and mechanics. Below is a breakdown of each key level feature:
+The levels in this game are designed to be progressively more challenging, with each new world introducing new obstacles, enemies, and mechanics. Our game recreation will include a level from begining to end starring the most basic, iconic and memorable blocks, enemies and power-ups. Below is a breakdown of each key level feature:
 
 ### Difficulty:
 - **Early Levels (World 1-1, 1-2, etc.):** These levels serve as the introduction to the game, focusing on basic mechanics like jumping, running, and collecting coins. Difficulty is low, with few obstacles or enemies. Players are encouraged to learn how the game works.
@@ -16,14 +16,14 @@ The levels in this game are designed to be progressively more challenging, with 
 
 ### Items/Power-ups/Enemies/Bosses:
 - **Items/Power-ups:**
-  - **Mushroom:** Grants the player an extra hit point, making Mario grow larger.
+  - **Mushroom:** Grants the player an extra hit point, making Mario grow larger. (will be featured in our prototype)
   - **Fire Flower:** Enables Mario to shoot fireballs to attack enemies.
   - **Star:** Grants invincibility for a limited time.
   - **Coins:** Collecting 100 coins gives the player an extra life.
   
 - **Enemies:**
-  - **Goomba:** Simple enemy that moves forward and can be jumped on.
-  - **Koopa Troopa:** Moves in a pattern and can be jumped on or attacked with fireballs.
+  - **Goomba:** Simple enemy that moves forward and can be jumped on. (will be present in our game protoype).
+  - **Koopa Troopa:** Moves in a pattern and can be jumped on or attacked with fireballs. When jumped on top, they hide in their shell and can be used as a projectile. Leaving them in that state will
   - **Piranha Plant:** Pops up from pipes and damages Mario on contact.
   - **Bullet Bill:** Shoots across the screen and must be avoided or destroyed.
   
