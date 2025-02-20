@@ -104,8 +104,9 @@ The player can use the following control scheme to interact with the game:
 With this design, we’ve ensured that gameplay remains simple yet engaging, with room for difficulty progression and strategic interaction with the environment and enemies.
 
 
+
 ***
 
 
-## Citations:
+# Citations:
 
