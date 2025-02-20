@@ -14,3 +14,5 @@ Sprite Sheets
 ![](https://www.spriters-resource.com/resources/sheets/145/147875.png?updated=1611672172)
 
 ![](https://img.itch.zone/aW1nLzEwNDY1OTc1LnBuZw==/original/me1ImD.png)
+
+All the buttons will only be created with typography and the navigation and selection of each option will be done with an arrow pointing to the current option selected and the player will have to press enter to select that option.
