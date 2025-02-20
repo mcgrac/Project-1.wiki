@@ -22,14 +22,20 @@ The levels in this game are designed to be progressively more challenging, with 
   - **Coins:** Collecting 100 coins gives the player an extra life.
   
 - **Enemies:**
-  - **Goomba:** Simple enemy that moves forward and can be jumped on. (will be present in our game protoype).
-  - **Koopa Troopa:** Moves in a pattern and can be jumped on or attacked with fireballs. When jumped on top, they hide in their shell and can be used as a projectile. Leaving them in that state will
-  - **Piranha Plant:** Pops up from pipes and damages Mario on contact.
+  - **Goomba:** Simple enemy that moves forward and can be jumped on. It looks like an angry little mushroom with roundish feet. (will be present in our game protoype)
+  - **Koopa Troopa:** Moves in a pattern and can be jumped on or attacked with fireballs. When jumped on top, they hide in their shell and can be used as a projectile. Leaving them in that state will make them respawn.
+  - **Piranha Plant:** Pops up from pipes and damages Mario on contact. They can be killed using projectiles just like the fire balls from the flower power-up.
   - **Bullet Bill:** Shoots across the screen and must be avoided or destroyed.
   
 - **Bosses:**
   - **Bowser Jr.:** Appears in multiple worlds, with increasing difficulty in each encounter.
   - **Bowser:** The final boss, who Mario must defeat by avoiding fireballs and jumping over pits.
+
+- **Other Characters:**
+  - **Luigi:** 
+![](https://static.wikia.nocookie.net/ssbb/images/7/76/Luigi_Super_Mario_Bros..jpg/revision/latest?cb=20130526174824&path-prefix=es)
+Can be selected as a second main character very similar to Mario but with green colored hair and t-shirt, and a white cap and overall.
+  - **Toad:** Appears at the end of the first 7 levels at the castle saying "Thank you Mario!".
 
 ### Collision Layout:
 Each level is designed with specific collisions in mind:
