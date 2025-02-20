@@ -41,7 +41,7 @@ The levels in this game are designed to be progressively more challenging, with 
 Can be selected as a second main character very similar to Mario but with green colored hair and t-shirt, and a white cap and overall.
   - **Toad:** 
 
-https://i.ytimg.com/vi/eZit993uDk4/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLAKhjNJ-3Vk35eFuM8ssgQbbVBe9g
+![](https://i.ytimg.com/vi/eZit993uDk4/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLAKhjNJ-3Vk35eFuM8ssgQbbVBe9g)
 
 Appears at the end of the first 7 levels at the castle saying "Thank you Mario!".
 
