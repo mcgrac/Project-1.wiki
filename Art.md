@@ -6,7 +6,9 @@
 
 ![maxresdefault](https://github.com/user-attachments/assets/4db3c0bc-9508-4489-8fb6-7ad75a9a9ace)
 
-![World_1-1_Super_Mario_Bros](https://github.com/user-attachments/assets/c482e358-fa9b-42f3-b241-6daf3eb0bbc5)
-
 ![images](https://github.com/user-attachments/assets/76568f14-60ca-4128-913a-c63a80d30266)
+
+![super-mario-bros-level-1-1-poster-36-x-24](https://github.com/user-attachments/assets/bb5a2915-78aa-4e2e-8047-6c1a828c2cd6)
+
+![459ffd2cecdb2a286d2879f6556ec2b7](https://github.com/user-attachments/assets/eb267bd5-3a30-421b-a30c-fc05c1a00017)
 
