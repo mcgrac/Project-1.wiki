@@ -26,10 +26,10 @@ The levels in this game are designed to be progressively more challenging, with 
 - **Enemies:**
   - **Goomba:** Simple enemy that moves forward and can be jumped on. It looks like an angry little mushroom with roundish feet. (will be present in our game protoype)
   - **Koopa Troopa:** Moves in a pattern and can be jumped on or attacked with fireballs. When jumped on top, they hide in their shell and can be used as a projectile. Leaving them in that state will make them respawn.
-  - **Piranha Plant:** Pops up from pipes and damages Mario on contact. They can be killed using projectiles just like the fire balls from the flower power-up.
+  - **Piranha Plant:** Pops up from pipes and damages Mario on contact. They can be killed using projectiles just like the fire balls from the flower power-up or with the star powe-up.
   - **Bullet Bill:** Shoots across the screen and must be avoided or destroyed.
 
-![](https://static.wikia.nocookie.net/smbhacksw256/images/f/f6/GoombaSMB.png/revision/latest?cb=20121229114509) ![](https://static.wikia.nocookie.net/smbhacksw256/images/2/29/Koopa.png/revision/latest?cb=20130102142142)
+![](https://static.wikia.nocookie.net/smbhacksw256/images/f/f6/GoombaSMB.png/revision/latest?cb=20121229114509) ![](https://static.wikia.nocookie.net/smbhacksw256/images/2/29/Koopa.png/revision/latest?cb=20130102142142) ![](https://static.wikia.nocookie.net/mariomaker/images/e/e1/Output.bfres_M1_Lyt_P_Pakkun_00.png/revision/latest/thumbnail/width/360/height/450?cb=20191219111459)
   
 - **Bosses:**
   - **Bowser Jr.:** Appears in multiple worlds, with increasing difficulty in each encounter.
