@@ -1,3 +1,5 @@
+# Menus
+
 The game will contain four main menus, the initial screen, the title screen, the game screen and the win/lose screen.
 
 1. Initial screen: this is the first screen the player will see. It will appear automatically when the game is executed and it will contain the game members and the title of the game. This screen will change to the title screen automatically after some seconds.
@@ -8,7 +10,7 @@ The game will contain four main menus, the initial screen, the title screen, the
 
 4. Win/lose screen: depending if the player achieve to arrive to the end of the level or not, a diferenet screen will appear. If the player completes the level a win screen will appear that will allow the player to return to the main menu. However, if the player doesn't complete the level a lose screen will appear, giving the player the options of retry the level or going back to the title screen (main menu).
 
-Sprite Sheets
+# Sprite Sheets
 
 
 ![](https://www.spriters-resource.com/resources/sheets/145/147875.png?updated=1611672172)
