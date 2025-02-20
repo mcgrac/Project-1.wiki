@@ -12,7 +12,7 @@
 - Yaqi Zheng, @yaqizheng7, Programmer
 
 ## Sections
-- General Analysis
+- [GeneralAnalysis](https://github.com/mcgrac/Project-1/wiki/Design)
 - Design
 - UI
 - Audio
