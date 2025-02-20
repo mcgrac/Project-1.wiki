@@ -1,4 +1,4 @@
-# Description:
+# Description
 
 **Super Mario Bros 1** is platformer video game developed by **Nintendo**. The main objective is to overcome all the levels with Mario to save Peach, the princess of the mushroom kingdom. In the levels there are different enemies, power ups and coins to collect.
 
