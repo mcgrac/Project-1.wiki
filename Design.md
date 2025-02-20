@@ -37,9 +37,8 @@ The levels in this game are designed to be progressively more challenging, with 
   - **Spiny:** They are the creatures spawned by Lakitu. They're covered in spikes and can be killed with projectiles or a star.
 
   
-- ## **Bosses:**
-  - **Bowser Jr.:** Appears in multiple worlds, with increasing difficulty in each encounter.
-  - **Bowser:** The final boss, who Mario must defeat by avoiding fireballs and jumping over pits.
+- **Bosses:**
+  - **Koopa King or Bowser:** The final boss, who Mario must defeat by avoiding fireballs and jumping over pits in the forth level of the 8th world. At every 4th stage, the first seven times, the player will encounter another enemy dressed up as bowser (goomba, koopa, spiny, hammer brothers, lakitu...), and it will be progressively more difficult, having the last two stages spawn hammers in addition to the fire balls all the other versions throw at mario. There are several ways to defeating the koopa king. Either by breaking the bridge and making him fall or by throwing fire balls at him.
 
 - **Other Characters:**
   - **Luigi:** 
