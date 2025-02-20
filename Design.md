@@ -102,3 +102,6 @@ The player can use the following control scheme to interact with the game:
 - Collecting items, interacting with pipes, or defeating enemies are all triggered by specific player actions, with animations and sounds accompanying the events.
 
 With this design, we’ve ensured that gameplay remains simple yet engaging, with room for difficulty progression and strategic interaction with the environment and enemies.
+
+## Citations:
+
