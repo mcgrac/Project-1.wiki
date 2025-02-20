@@ -1,5 +1,7 @@
 # Design of Mario Bros 1 (Nes):
 
+![](https://www.retroplace.com/pics/fc/packshots/3272--super-mario-bros.png)
+
 ## Narrative Structure
 In the original *Super Mario Bros 1*, just in like many other games from the saga, players will follow the storyline of Mario's journey to rescue Princess Peach, who has been kidnapped by the villainous Bowser. The narrative is structured around Mario's traversal through various themed worlds, each with multiple levels old platformer styled, and full of enemies that have become classics of the franchise (goomba, troopa, bullet bill...). The story unfolds as Mario ventures through each world, fighting enemies, overcoming obstacles, and collecting power-ups in a race to reach the castle where Princess Peach is held captive, ending each level in the iconic flag scene.
 
