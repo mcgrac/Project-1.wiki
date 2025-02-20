@@ -2,6 +2,8 @@
 
 ![](https://th.bing.com/th/id/R.f396e132b9efbe73024e7cc68472d55c?rik=VXjgWoaBDyMyHA&riu=http%3a%2f%2fpixelartmaker.com%2fart%2fe443d1adb94fe6a.png&ehk=nY0lnXa7RnrQrmAybwONMVcp%2feg88gkyut%2b2NBpKRYA%3d&risl=&pid=ImgRaw&r=0)
 
+![](https://nes-sprite.resampled.ru/upload/supermariobros/mariobros.png)
+
 ![mes-mini-super-mario-bros-1](https://github.com/user-attachments/assets/f8c3ff89-7aea-48f1-addb-8c3c8d7800be)
 
 ![maxresdefault](https://github.com/user-attachments/assets/37d115c2-5fb4-4850-acb2-c8dd7d02cbc4)
