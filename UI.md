@@ -1,1 +1,1 @@
-d
+The game will contain four main menus. The first one will be the welcome one, where wil appear all the game members and the title of the game. Au
