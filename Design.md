@@ -36,9 +36,6 @@ The levels in this game are designed to be progressively more challenging, with 
 
   - **Spiny:** They are the creatures spawned by Lakitu. They're covered in spikes and can be killed with projectiles or a star.
 
-![](https://elmariodelocho.wordpress.com/wp-content/uploads/2016/12/7-4-5-hammer-brother.png) ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4a9Gqp_uJenn_x3nQPH58mepjwZ8VDCJznw&s)
-
-
   
 - **Bosses:**
   - **Bowser Jr.:** Appears in multiple worlds, with increasing difficulty in each encounter.
