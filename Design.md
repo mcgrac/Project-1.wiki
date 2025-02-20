@@ -33,7 +33,9 @@ The levels in this game are designed to be progressively more challenging, with 
 
 - **Other Characters:**
   - **Luigi:** 
+
 ![](https://static.wikia.nocookie.net/ssbb/images/7/76/Luigi_Super_Mario_Bros..jpg/revision/latest?cb=20130526174824&path-prefix=es)
+
 Can be selected as a second main character very similar to Mario but with green colored hair and t-shirt, and a white cap and overall.
   - **Toad:** Appears at the end of the first 7 levels at the castle saying "Thank you Mario!".
 
