@@ -28,6 +28,8 @@ The levels in this game are designed to be progressively more challenging, with 
   - **Koopa Troopa:** Moves in a pattern and can be jumped on or attacked with fireballs. When jumped on top, they hide in their shell and can be used as a projectile. Leaving them in that state will make them respawn.
   - **Piranha Plant:** Pops up from pipes and damages Mario on contact. They can be killed using projectiles just like the fire balls from the flower power-up.
   - **Bullet Bill:** Shoots across the screen and must be avoided or destroyed.
+
+![](https://static.wikia.nocookie.net/smbhacksw256/images/f/f6/GoombaSMB.png/revision/latest?cb=20121229114509) ![](https://static.wikia.nocookie.net/smbhacksw256/images/2/29/Koopa.png/revision/latest?cb=20130102142142)
   
 - **Bosses:**
   - **Bowser Jr.:** Appears in multiple worlds, with increasing difficulty in each encounter.
