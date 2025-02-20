@@ -1,14 +1,14 @@
-Description:
+# Description:
 
-Super Mario Bros 1 is platformer video game developed by Nintendo. The main objective is to overcome all the levels with Mario to save the princess. In the levels there are different enemies, power ups and coins to collect.
+**Super Mario Bros 1** is platformer video game developed by **Nintendo**. The main objective is to overcome all the levels with Mario to save Peach, the princess of the mushroom kingdom. In the levels there are different enemies, power ups and coins to collect.
 ![SI_3DSVC_SuperMarioBros](https://github.com/user-attachments/assets/4355ab00-243c-4850-ba37-e867c74171e8)
 
-Students involved
+## Students involved
 - Bernat Pazos, @Orlock6400, Artist
 - Marc Sierra, @mcgrac, Programmer
 - Yaqi Zheng, @yaqizheng7, Programmer
 
-Sections
+## Sections
 - General Analysis
 - Design
 - UI
