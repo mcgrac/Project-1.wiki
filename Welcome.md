@@ -13,7 +13,7 @@
 
 ## Sections
 - [GeneralAnalysis](https://github.com/mcgrac/Project-1/wiki/Design)
-- Design
+- [Design](https://github.com/mcgrac/Project-1/wiki/Design)
 - UI
 - Audio
 - Art
