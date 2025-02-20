@@ -12,10 +12,6 @@
 
 ![459ffd2cecdb2a286d2879f6556ec2b7](https://github.com/user-attachments/assets/eb267bd5-3a30-421b-a30c-fc05c1a00017)
 
-![hq720](https://github.com/user-attachments/assets/f8764992-7ca7-4827-953d-3f91c8bb4364)
-
-![maxresdefault](https://github.com/user-attachments/assets/c66e1279-1e27-4526-87da-d45d42f782dd)
-
 ![hqdefault](https://github.com/user-attachments/assets/b6996708-13b7-406b-8405-229075e0ff02)
 
 ![maxresdefault](https://github.com/user-attachments/assets/03a0f0ae-53c1-46f9-a43e-016359a4ab4a)
