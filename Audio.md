@@ -15,6 +15,8 @@
 - Game over: when there are no more lives and Mario dies
 
 # Links:
+[Music](https://downloads.khinsider.com/game-soundtracks/album/super-mario-bros)
+
 [FX](https://themushroomkingdom.net/media/smb/wav)
 
-[Music](https://downloads.khinsider.com/game-soundtracks/album/super-mario-bros)
+
