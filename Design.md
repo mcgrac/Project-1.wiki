@@ -36,7 +36,7 @@ The levels in this game are designed to be progressively more challenging, with 
 
   - **Spiny:** They are the creatures spawned by Lakitu. They're covered in spikes and can be killed with projectiles or a star.
 
-![](https://elmariodelocho.wordpress.com/wp-content/uploads/2016/12/7-4-5-hammer-brother.png) ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4a9Gqp_uJenn_x3nQPH58mepjwZ8VDCJznw&s) ![](https://pm1.aminoapps.com/6546/c3763ad3f9f14b70fa60430418bbe7ac86518fbd_hq.jpg)
+![](https://elmariodelocho.wordpress.com/wp-content/uploads/2016/12/7-4-5-hammer-brother.png) ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4a9Gqp_uJenn_x3nQPH58mepjwZ8VDCJznw&s)
 
 
   
