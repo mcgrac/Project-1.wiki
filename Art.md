@@ -40,6 +40,12 @@ The art will be pixel-art style, with simple and plain colours with nearly none 
 
 
 
+[Enemies](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DMUCGja6DxF8&psig=AOvVaw3Eg-QP9bskV95X_Qp7ht2g&ust=1740480080438000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCLig99iP3IsDFQAAAAAdAAAAABAE)
+
+[Castle](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DyOHaO-Bn90Q&psig=AOvVaw18ILapmvZEZ8-ErDnrE1zT&ust=1740480069786000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCOCE_dOP3IsDFQAAAAAdAAAAABAE)
+
+[Level](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.themushroomnola.com%2Fsuper-mario-bros-level-1-1-poster-24-x-36.html&psig=AOvVaw0pkZhSHxx5gFmRzIYH_Awk&ust=1740480049741000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCIj1isuP3IsDFQAAAAAdAAAAABAE)
+
 [Water level](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DzhZdVeBe_m8&psig=AOvVaw36yzFWyx-UX_YF13tvDDsB&ust=1740480019414000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCIiOhryP3IsDFQAAAAAdAAAAABAE)
 
 [Initial screen](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DDMKMsw4t2ZE&psig=AOvVaw0ePWQi5MyxRKXQjaM7o4_r&ust=1740479969044000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCKDzgKSP3IsDFQAAAAAdAAAAABAE)
