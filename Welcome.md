@@ -12,33 +12,33 @@
 - Yaqi Zheng, @yaqizheng7, Programmer
 
 ## Sections
-- [## General Analysis ##](https://github.com/mcgrac/Project-1/wiki/General-Analysis)
+- [General Analysis](https://github.com/mcgrac/Project-1/wiki/General-Analysis)
 
->> [Narrative Structure](https://github.com/mcgrac/Project-1/wiki/Design#narrative-structure)
+    [Narrative Structure](https://github.com/mcgrac/Project-1/wiki/Design#narrative-structure)
 
-> [Background Storyline:](https://github.com/mcgrac/Project-1/wiki/Design#background-storyline)
+ [Background Storyline:](https://github.com/mcgrac/Project-1/wiki/Design#background-storyline)
 
-> [Analysis of Each Level](https://github.com/mcgrac/Project-1/wiki/Design#analysis-of-each-level)
+ [Analysis of Each Level](https://github.com/mcgrac/Project-1/wiki/Design#analysis-of-each-level)
 
-> [Difficulty:](https://github.com/mcgrac/Project-1/wiki/Design#difficulty)
+ [Difficulty:](https://github.com/mcgrac/Project-1/wiki/Design#difficulty)
 
-> [Items/Power-ups/Enemies/Bosses:](https://github.com/mcgrac/Project-1/wiki/Design#itemspower-upsenemiesbosses)
+ [Items/Power-ups/Enemies/Bosses:](https://github.com/mcgrac/Project-1/wiki/Design#itemspower-upsenemiesbosses)
 
-> [Collision Layout:](https://github.com/mcgrac/Project-1/wiki/Design#collision-layout)
+ [Collision Layout:](https://github.com/mcgrac/Project-1/wiki/Design#collision-layout)
 
-> [Gameplay](https://github.com/mcgrac/Project-1/wiki/Design#gameplay)
+ [Gameplay](https://github.com/mcgrac/Project-1/wiki/Design#gameplay)
 
-> [Core Mechanics:](https://github.com/mcgrac/Project-1/wiki/Design#core-mechanics)
+ [Core Mechanics:](https://github.com/mcgrac/Project-1/wiki/Design#core-mechanics)
 
-> [Events and Actions:](https://github.com/mcgrac/Project-1/wiki/Design#events-and-actions)
+ [Events and Actions:](https://github.com/mcgrac/Project-1/wiki/Design#events-and-actions)
 
-> [Objects to Define:](https://github.com/mcgrac/Project-1/wiki/Design#objects-to-define)
+ [Objects to Define:](https://github.com/mcgrac/Project-1/wiki/Design#objects-to-define)
 
-> [Controls](https://github.com/mcgrac/Project-1/wiki/Design#controls)
+ [Controls](https://github.com/mcgrac/Project-1/wiki/Design#controls)
 
-> [Keyboard Controls:](https://github.com/mcgrac/Project-1/wiki/Design#keyboard-controls)
+ [Keyboard Controls:](https://github.com/mcgrac/Project-1/wiki/Design#keyboard-controls)
 
-> [Gamepad Controls:](https://github.com/mcgrac/Project-1/wiki/Design#gamepad-controls)
+ [Gamepad Controls:](https://github.com/mcgrac/Project-1/wiki/Design#gamepad-controls)
 
 > [Relating User Actions:](https://github.com/mcgrac/Project-1/wiki/Design#relating-user-actions)
 
