@@ -7,9 +7,9 @@
 ![SI_3DSVC_SuperMarioBros](https://github.com/user-attachments/assets/4355ab00-243c-4850-ba37-e867c74171e8)
 
 ## Students involved
-- Bernat Pazos, @Orlock6400, Artist
-- Marc Sierra, @mcgrac, Programmer
-- Yaqi Zheng, @yaqizheng7, Programmer
+- Bernat Pazos, @[Orlock6400](https://github.com/Orlock6400), Artist
+- Marc Sierra, @[mcgrac](https://github.com/mcgrac), Programmer
+- Yaqi Zheng, @[yaqizheng7](https://github.com/yaqizheng7), Programmer
 
 ## Sections
 - [General Analysis](https://github.com/mcgrac/Project-1/wiki/General-Analysis)
