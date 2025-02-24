@@ -40,6 +40,10 @@ The art will be pixel-art style, with simple and plain colours with nearly none 
 
 
 
+[Water level](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DzhZdVeBe_m8&psig=AOvVaw36yzFWyx-UX_YF13tvDDsB&ust=1740480019414000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCIiOhryP3IsDFQAAAAAdAAAAABAE)
+
+[Initial screen](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DDMKMsw4t2ZE&psig=AOvVaw0ePWQi5MyxRKXQjaM7o4_r&ust=1740479969044000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCKDzgKSP3IsDFQAAAAAdAAAAABAE)
+
 [Coin](https://www.google.com/url?sa=i&url=https%3A%2F%2Fca.wikipedia.org%2Fwiki%2FFitxer%3ASuper_Mario_Bros._coin_edited.svg&psig=AOvVaw0jp8eeRPk__1BNGsHwmUBa&ust=1740479935620000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCLDUgZSP3IsDFQAAAAAdAAAAABAE)
 
 [Fireball](https://www.google.com/url?sa=i&url=https%3A%2F%2Fse.pinterest.com%2Fpin%2F820640363322162711%2F&psig=AOvVaw08-HyAktPRC7focImzjQor&ust=1740479890302000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCLDUw_6O3IsDFQAAAAAdAAAAABAE)
