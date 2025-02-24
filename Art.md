@@ -1,5 +1,7 @@
 The art will be pixel-art style, with simple and plain colours with nearly none shades. The general mood will be childish. The background and all the elements in scene will be done with bright colours meanwhile the character of Mario is more low saturated.
 
+# MARIO
+
 ![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dzko8sjPD-5M&psig=AOvVaw01vCjDhOOxeiKucG4oatMe&ust=1740144342916000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCNjorf2s0osDFQAAAAAdAAAAABAw)
 
 ![](https://th.bing.com/th/id/R.f396e132b9efbe73024e7cc68472d55c?rik=VXjgWoaBDyMyHA&riu=http%3a%2f%2fpixelartmaker.com%2fart%2fe443d1adb94fe6a.png&ehk=nY0lnXa7RnrQrmAybwONMVcp%2feg88gkyut%2b2NBpKRYA%3d&risl=&pid=ImgRaw&r=0)
@@ -8,13 +10,17 @@ The art will be pixel-art style, with simple and plain colours with nearly none 
 
 ![](https://i.pinimg.com/474x/67/7e/d8/677ed824dfa59a87e130a1c0061b0b70.jpg)
 
+# ENEMIES
+
 ![mes-mini-super-mario-bros-1](https://github.com/user-attachments/assets/f8c3ff89-7aea-48f1-addb-8c3c8d7800be)
+
+# BACKGROUND
 
 ![maxresdefault](https://github.com/user-attachments/assets/37d115c2-5fb4-4850-acb2-c8dd7d02cbc4)
 
-![maxresdefault](https://github.com/user-attachments/assets/4db3c0bc-9508-4489-8fb6-7ad75a9a9ace)
-
 ![images](https://github.com/user-attachments/assets/76568f14-60ca-4128-913a-c63a80d30266)
+
+![maxresdefault](https://github.com/user-attachments/assets/4db3c0bc-9508-4489-8fb6-7ad75a9a9ace)
 
 ![super-mario-bros-level-1-1-poster-36-x-24](https://github.com/user-attachments/assets/bb5a2915-78aa-4e2e-8047-6c1a828c2cd6)
 
