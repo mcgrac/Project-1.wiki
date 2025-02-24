@@ -12,7 +12,7 @@
 - Yaqi Zheng, @yaqizheng7, Programmer
 
 ## Sections
-- [##GeneralAnalysis##](https://github.com/mcgrac/Project-1/wiki/General-Analysis)
+- [## General Analysis ##](https://github.com/mcgrac/Project-1/wiki/General-Analysis)
 
 >> [Narrative Structure](https://github.com/mcgrac/Project-1/wiki/Design#narrative-structure)
 
