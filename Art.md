@@ -10,13 +10,13 @@ The art will be pixel-art style, with simple and plain colours with nearly none 
 
 ![](https://i.pinimg.com/474x/67/7e/d8/677ed824dfa59a87e130a1c0061b0b70.jpg)
 
-# ENEMIES
-
 ![mes-mini-super-mario-bros-1](https://github.com/user-attachments/assets/f8c3ff89-7aea-48f1-addb-8c3c8d7800be)
 
-# BACKGROUND
+# ENEMIES
 
 ![maxresdefault](https://github.com/user-attachments/assets/37d115c2-5fb4-4850-acb2-c8dd7d02cbc4)
+
+# BACKGROUND
 
 ![images](https://github.com/user-attachments/assets/76568f14-60ca-4128-913a-c63a80d30266)
 
