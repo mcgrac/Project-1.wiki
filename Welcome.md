@@ -23,4 +23,4 @@
 
 ### Images
 
-Nintendo. (2007). Super Mario Bros. - Imagen promocional de la Virtual Console en 3DS [Imagen]. https://www.nintendo.com/eu/media/images/10_share_images/games_15/virtual_console_nintendo_3ds_7/SI_3DSVC_SuperMarioBros.jpg
+Nintendo. (2007). Super Mario Bros. - Promotional image for Virtual Console on 3DS [Image]. https://www.nintendo.com/eu/media/images/10_share_images/games_15/virtual_console_nintendo_3ds_7/SI_3DSVC_SuperMarioBros.jpg
