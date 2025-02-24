@@ -38,7 +38,15 @@ The art will be pixel-art style, with simple and plain colours with nearly none 
 
 # CITACIONS
 
+[Mario animations](https://th.bing.com/th/id/R.f396e132b9efbe73024e7cc68472d55c?rik=VXjgWoaBDyMyHA&riu=http%3a%2f%2fpixelartmaker.com%2fart%2fe443d1adb94fe6a.png&ehk=nY0lnXa7RnrQrmAybwONMVcp%2feg88gkyut%2b2NBpKRYA%3d&risl=&pid=ImgRaw&r=0)
 
+[Mario sprites](https://nes-sprite.resampled.ru/upload/supermariobros/mariobros.png)
+
+[Mario sprites](https://i.pinimg.com/474x/67/7e/d8/677ed824dfa59a87e130a1c0061b0b70.jpg)
+
+[Mario](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.anaitgames.com%2Farticulos%2Fmes-mini-super-mario-bros&psig=AOvVaw1hF6cZyf-wIt7V8OgTRE0j&ust=1740480106584000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCPCH4OWP3IsDFQAAAAAdAAAAABAE)
+
+[Mario versions](https://www.google.com/url?sa=i&url=https%3A%2F%2Fjp.pinterest.com%2Fpin%2F189432728073048879%2F&psig=AOvVaw1V8LXikeZmPrkGnj7DbSqG&ust=1740480338794000&source=images&cd=vfe&opi=89978449&ved=0CBAQjRxqFwoTCJi2ldSQ3IsDFQAAAAAdAAAAABAE)
 
 [Enemies](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DMUCGja6DxF8&psig=AOvVaw3Eg-QP9bskV95X_Qp7ht2g&ust=1740480080438000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCLig99iP3IsDFQAAAAAdAAAAABAE)
 
