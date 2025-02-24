@@ -24,9 +24,10 @@ The art will be pixel-art style, with simple and plain colours with nearly none 
 
 ![super-mario-bros-level-1-1-poster-36-x-24](https://github.com/user-attachments/assets/bb5a2915-78aa-4e2e-8047-6c1a828c2cd6)
 
-![459ffd2cecdb2a286d2879f6556ec2b7](https://github.com/user-attachments/assets/eb267bd5-3a30-421b-a30c-fc05c1a00017)
-
 ![hqdefault](https://github.com/user-attachments/assets/b6996708-13b7-406b-8405-229075e0ff02)
+
+
+![459ffd2cecdb2a286d2879f6556ec2b7](https://github.com/user-attachments/assets/eb267bd5-3a30-421b-a30c-fc05c1a00017)
 
 ![maxresdefault](https://github.com/user-attachments/assets/03a0f0ae-53c1-46f9-a43e-016359a4ab4a)
 
