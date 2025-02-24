@@ -36,6 +36,14 @@ The art will be pixel-art style, with simple and plain colours with nearly none 
 
 ![459ffd2cecdb2a286d2879f6556ec2b7](https://github.com/user-attachments/assets/eb267bd5-3a30-421b-a30c-fc05c1a00017)
 
+# CITACIONS
+
+
+
+[Coin](https://www.google.com/url?sa=i&url=https%3A%2F%2Fca.wikipedia.org%2Fwiki%2FFitxer%3ASuper_Mario_Bros._coin_edited.svg&psig=AOvVaw0jp8eeRPk__1BNGsHwmUBa&ust=1740479935620000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCLDUgZSP3IsDFQAAAAAdAAAAABAE)
+
+[Fireball](https://www.google.com/url?sa=i&url=https%3A%2F%2Fse.pinterest.com%2Fpin%2F820640363322162711%2F&psig=AOvVaw08-HyAktPRC7focImzjQor&ust=1740479890302000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCLDUw_6O3IsDFQAAAAAdAAAAABAE)
+
 
 
 
