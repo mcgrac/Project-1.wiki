@@ -117,6 +117,16 @@ With this design, we’ve ensured that gameplay remains simple yet engaging, wit
 
 # Citations:
 
+## Information:
+
+Nintendo. (n.d.). Super Mario Bros. Retrieved February 24, 2025, from https://www.nintendo.com/
+
+Super Mario Wiki. (n.d.). Super Mario Bros. Retrieved February 24, 2025, from https://www.mariowiki.com/
+
+Viquipedia. (n.d.). Super Mario Bros. Retrieved February 24, 2025, from https://ca.wikipedia.org/wiki/Super_Mario_Bros
+
+GameFAQs. (n.d.). Super Mario Bros. Retrieved February 24, 2025, from https://www.gamefaqs.gamespot.com
+
 ## Images:
 
 Super Mario Bros. Packshot. Retroplace, https://www.retroplace.com/pics/fc/packshots/3272--super-mario-bros.png.
