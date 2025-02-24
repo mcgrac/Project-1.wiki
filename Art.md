@@ -26,13 +26,15 @@ The art will be pixel-art style, with simple and plain colours with nearly none 
 
 ![hqdefault](https://github.com/user-attachments/assets/b6996708-13b7-406b-8405-229075e0ff02)
 
-![459ffd2cecdb2a286d2879f6556ec2b7](https://github.com/user-attachments/assets/eb267bd5-3a30-421b-a30c-fc05c1a00017)
+# MENU
 
 ![maxresdefault](https://github.com/user-attachments/assets/03a0f0ae-53c1-46f9-a43e-016359a4ab4a)
 
 # OTHERS
 
 ![images](https://github.com/user-attachments/assets/76568f14-60ca-4128-913a-c63a80d30266)
+
+![459ffd2cecdb2a286d2879f6556ec2b7](https://github.com/user-attachments/assets/eb267bd5-3a30-421b-a30c-fc05c1a00017)
 
 
 
