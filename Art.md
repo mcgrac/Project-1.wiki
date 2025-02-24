@@ -12,13 +12,13 @@ The art will be pixel-art style, with simple and plain colours with nearly none 
 
 ![mes-mini-super-mario-bros-1](https://github.com/user-attachments/assets/f8c3ff89-7aea-48f1-addb-8c3c8d7800be)
 
+![maxresdefault](https://github.com/user-attachments/assets/0f359506-d340-4f9f-af8a-3b678f385fbb)
+
 # ENEMIES
 
 ![maxresdefault](https://github.com/user-attachments/assets/37d115c2-5fb4-4850-acb2-c8dd7d02cbc4)
 
 # BACKGROUND
-
-![images](https://github.com/user-attachments/assets/76568f14-60ca-4128-913a-c63a80d30266)
 
 ![maxresdefault](https://github.com/user-attachments/assets/4db3c0bc-9508-4489-8fb6-7ad75a9a9ace)
 
@@ -26,12 +26,15 @@ The art will be pixel-art style, with simple and plain colours with nearly none 
 
 ![hqdefault](https://github.com/user-attachments/assets/b6996708-13b7-406b-8405-229075e0ff02)
 
-
 ![459ffd2cecdb2a286d2879f6556ec2b7](https://github.com/user-attachments/assets/eb267bd5-3a30-421b-a30c-fc05c1a00017)
 
 ![maxresdefault](https://github.com/user-attachments/assets/03a0f0ae-53c1-46f9-a43e-016359a4ab4a)
 
-![maxresdefault](https://github.com/user-attachments/assets/0f359506-d340-4f9f-af8a-3b678f385fbb)
+# OTHERS
+
+![images](https://github.com/user-attachments/assets/76568f14-60ca-4128-913a-c63a80d30266)
+
+
 
 
 
