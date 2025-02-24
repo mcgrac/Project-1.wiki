@@ -120,19 +120,19 @@ With this design, we’ve ensured that gameplay remains simple yet engaging, wit
 ## Images:
 
 Super Mario Bros. Packshot. Retroplace, https://www.retroplace.com/pics/fc/packshots/3272--super-mario-bros.png.
+
 Image of Goomba:
-
 Goomba (Super Mario Bros.). SMW Hacks Wiki, https://static.wikia.nocookie.net/smbhacksw256/images/f/f6/GoombaSMB.png/revision/latest?cb=20121229114509.
+
 Image of Koopa Troopa:
-
 Koopa Troopa (Super Mario Bros.). SMW Hacks Wiki, https://static.wikia.nocookie.net/smbhacksw256/images/2/29/Koopa.png/revision/latest?cb=20130102142142.
+
 Image of Piranha Plant:
-
 Piranha Plant (Super Mario Maker). Mario Wiki, https://static.wikia.nocookie.net/mariomaker/images/e/e1/Output.bfres_M1_Lyt_P_Pakkun_00.png/revision/latest/thumbnail/width/360/height/450?cb=20191219111459.
+
 Image of Luigi:
-
 Luigi (Super Mario Bros.). Super Smash Bros. Wiki, https://static.wikia.nocookie.net/ssbb/images/7/76/Luigi_Super_Mario_Bros..jpg/revision/latest?cb=20130526174824&path-prefix=es.
-Image of Mario (Super Mario Bros.):
 
+Image of Mario (Super Mario Bros.):
 Mario (Super Mario Bros.). YouTube, https://i.ytimg.com/vi/eZit993uDk4/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLAKhjNJ-3Vk35eFuM8ssgQbbVBe9g.
 
