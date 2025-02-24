@@ -10,6 +10,7 @@
 - Bernat Pazos, @[Orlock6400](https://github.com/Orlock6400), Artist
 - Marc Sierra, @[mcgrac](https://github.com/mcgrac), Programmer
 - Yaqi Zheng, @[yaqizheng7](https://github.com/yaqizheng7), Programmer
+- Arshdeep Kaur, @[Arshdeep-upc](https://github.com/Arshdeep-upc)
 
 ## Sections
 - [General Analysis](https://github.com/mcgrac/Project-1/wiki/General-Analysis)
