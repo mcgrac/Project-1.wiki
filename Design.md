@@ -54,7 +54,7 @@ Appears at the end of the first 7 levels at the castle saying "Thank you Mario!"
 
 ### Collision Layout:
 Each level is designed with specific collisions in mind:
-- **Ground Platforms:** Mario can walk or jump on solid ground. These platforms often contain hidden blocks that reward players with power-ups.
+- **Ground Platforms:** Mario can walk or jump on solid ground. These platforms often contain hidden blocks that reward players with power-ups or coins.
 - **Pipes:** Some pipes act as entrances to secret areas or sub-levels. Mario can enter certain pipes to access hidden zones or shortcuts.
 - **Ceilings/ Walls:** Mario's movement is restricted by walls and ceilings, which also influence jumping dynamics. For example, a ceiling will stop a jump mid-air.
 - **Enemies:** Enemies collide with Mario on contact, causing him to lose a life or revert to his smaller form.
