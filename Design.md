@@ -16,9 +16,11 @@ The levels in this game are designed to be progressively more challenging, with 
 - **Mid Levels (World 2, 3, 4):** As the game progresses, difficulty increases. The player faces more complex platforming challenges, including moving platforms, pits, and tougher enemies. Hidden areas with extra lives and power-ups begin to appear.
 - **Late Levels (World 5 and beyond):** Levels here are designed to be more punishing, with precise platforming, fast-moving enemies, and tricky jumps. Boss fights become more complex, requiring multiple hits or specific strategies to defeat.
 
+Our prototype will only feature a plane level with floor, a background, mario himself, an enemy (Goomba) and the receiving damage and losing features.
+
 ### Items/Power-ups/Enemies/Bosses:
 - **Items/Power-ups:**
-  - **Mushroom:** Grants the player an extra hit point, making Mario grow larger. (will be featured in our prototype)
+  - **Mushroom:** Grants the player an extra hit point, making Mario grow larger (will be featured in our prototype). A constant variable in the player class should be a checker of what state he is in. Maybe a 2 for large Mario, 1 for short Mario and 0 if the player died. This should change the sprite from the small Mario to the big one and change also the hitbox. After being hit, this variable should go down by 1 and grant him immunity for a couple seconds (which means that the receiving damage function should deactivate).
   - **Fire Flower:** Enables Mario to shoot fireballs to attack enemies.
   - **Star:** Grants invincibility for a limited time.
   - **Coins:** Collecting 100 coins gives the player an extra life.
@@ -54,7 +56,7 @@ Appears at the end of the first 7 levels at the castle saying "Thank you Mario!"
 
 ### Collision Layout:
 Each level is designed with specific collisions in mind:
-- **Ground Platforms:** Mario can walk or jump on solid ground. These platforms often contain hidden blocks that reward players with power-ups or coins.
+- **Ground Platforms:** Mario can walk or jump on solid ground. These platforms often contain hidden blocks that reward players with power-ups.
 - **Pipes:** Some pipes act as entrances to secret areas or sub-levels. Mario can enter certain pipes to access hidden zones or shortcuts.
 - **Ceilings/ Walls:** Mario's movement is restricted by walls and ceilings, which also influence jumping dynamics. For example, a ceiling will stop a jump mid-air.
 - **Enemies:** Enemies collide with Mario on contact, causing him to lose a life or revert to his smaller form.
@@ -63,8 +65,8 @@ Each level is designed with specific collisions in mind:
 The gameplay of this recreation is designed to be faithful to the original *Super Mario Bros.* while introducing some subtle improvements. Here’s an overview of the key mechanics:
 
 ### Core Mechanics:
-- **Movement:** The player can control Mario’s movement using either the keyboard or a gamepad. Mario moves left and right across the screen, jumps, and interacts with various objects in the environment.
-- **Jumping:** Jumping is a central mechanic. Players can control how high or far Mario jumps depending on how long the jump button is held. Different enemies and platforms require different jumping tactics.
+- **Movement:** The player can control Mario’s movement using the keybord. Mario moves left and right across the screen (A and D for moving backwards and forward), jumps (either press W or the Spacebar), and interacts with various objects in the environment (whenever their hitboxes collide).
+- **Jumping:** Jumping is a central mechanic. Players can control how high or far Mario jumps depending on how long the jump button is held. Different enemies and platforms require different jumping tactics. We should check if the jump key is being pressed and increase the jumping strength until the key is released or when the maximum jump strength is reached. The character has to increase hight while jumping.
 - **Power-ups:** Power-ups appear in blocks that Mario can hit from below, making them fall. Collecting certain items grants Mario enhanced abilities (like shooting fireballs).
   
 ### Events and Actions:
@@ -145,4 +147,3 @@ Luigi (Super Mario Bros.). Super Smash Bros. Wiki, https://static.wikia.nocookie
 
 Image of Mario (Super Mario Bros.):
 Mario (Super Mario Bros.). YouTube, https://i.ytimg.com/vi/eZit993uDk4/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLAKhjNJ-3Vk35eFuM8ssgQbbVBe9g.
-
