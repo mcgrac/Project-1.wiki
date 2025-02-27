@@ -51,19 +51,26 @@ Mario: Imagen de Super Mario Bros. AnaitGames.
 Mario versions:
 (https://www.google.com/urlsa=i&url=https%3A%2F%2Fjp.pinterest.com%2Fpin%2F189432728073048879%2F&psig=AOvVaw1V8LXikeZmPrkGnj7DbSqG&ust=1740480338794000&source=images&cd=vfe&opi=89978449&ved=0CBAQjRxqFwoTCJi2ldSQ3IsDFQAAAAAdAAAAABAE)
 
-[Enemies](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DMUCGja6DxF8&psig=AOvVaw3Eg-QP9bskV95X_Qp7ht2g&ust=1740480080438000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCLig99iP3IsDFQAAAAAdAAAAABAE)
+Enemies: Screenshot of the video MUCGja6DxF8. YouTube.
+(https://i.ytimg.com/vi/MUCGja6DxF8/maxresdefault.jpg)
 
-[Castle](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DyOHaO-Bn90Q&psig=AOvVaw18ILapmvZEZ8-ErDnrE1zT&ust=1740480069786000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCOCE_dOP3IsDFQAAAAAdAAAAABAE)
+Castle: Screenshot of the video yOHaO-Bn90Q. YouTube.
+(https://i.ytimg.com/vi/yOHaO-Bn90Q/maxresdefault.jpg)
 
-[Level](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.themushroomnola.com%2Fsuper-mario-bros-level-1-1-poster-24-x-36.html&psig=AOvVaw0pkZhSHxx5gFmRzIYH_Awk&ust=1740480049741000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCIj1isuP3IsDFQAAAAAdAAAAABAE)
+Level: Super Mario Bros. Level 1-1 poster. Shoplightspeed.
+(https://cdn.shoplightspeed.com/shops/633679/files/58025464/super-mario-bros-level-1-1-poster-36-x-24.jpg)
 
-[Water level](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DzhZdVeBe_m8&psig=AOvVaw36yzFWyx-UX_YF13tvDDsB&ust=1740480019414000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCIiOhryP3IsDFQAAAAAdAAAAABAE)
+Water level: Screenshot of the video zhZdVeBe. YouTube
+(https://i.ytimg.com/vi/zhZdVeBe_m8/hqdefault.jpg)
 
-[Initial screen](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DDMKMsw4t2ZE&psig=AOvVaw0ePWQi5MyxRKXQjaM7o4_r&ust=1740479969044000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCKDzgKSP3IsDFQAAAAAdAAAAABAE)
+Initial screen: Screenshot of the video DMKMsw4t2ZE. YouTube.
+(https://i.ytimg.com/vi/DMKMsw4t2ZE/maxresdefault.jpg)
 
-[Coin](https://www.google.com/url?sa=i&url=https%3A%2F%2Fca.wikipedia.org%2Fwiki%2FFitxer%3ASuper_Mario_Bros._coin_edited.svg&psig=AOvVaw0jp8eeRPk__1BNGsHwmUBa&ust=1740479935620000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCLDUgZSP3IsDFQAAAAAdAAAAABAE)
+Coin: Super Mario Bros.coin. Vikipedia.
+(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1taDoxjDIQjpgFNk0C0mzawZ_5WDe9SgWOA&s)
 
-[Fireball](https://www.google.com/url?sa=i&url=https%3A%2F%2Fse.pinterest.com%2Fpin%2F820640363322162711%2F&psig=AOvVaw08-HyAktPRC7focImzjQor&ust=1740479890302000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCLDUw_6O3IsDFQAAAAAdAAAAABAE)
+Fireball: Mario Fireball. Pinterest.
+(https://www.google.com/url?sa=i&url=https%3A%2F%2Fse.pinterest.com%2Fpin%2F820640363322162711%2F&psig=AOvVaw08-HyAktPRC7focImzjQor&ust=1740479890302000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCLDUw_6O3IsDFQAAAAAdAAAAABAE)
 
 
 
