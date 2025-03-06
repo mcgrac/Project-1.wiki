@@ -13,12 +13,14 @@
 - Lost a life: when Mario loses a life
 - Level complete: when one level is completed
 - Game over: when there are no more lives and Mario dies
-- Small Mario: when mario is small
-- Big Mario: when mario picks a power-up and it is bigger
+- Small Mario: when Mario is small
+- Big Mario: when Mario picks a power-up and it is bigger
 
 # Links:
 [Music](https://downloads.khinsider.com/game-soundtracks/album/super-mario-bros)
 
 [FX](https://themushroomkingdom.net/media/smb/wav)
+
+[Mario audios](https://github.com/mcgrac/Project-1/blob/main/Audios%20mario.zip)
 
 
