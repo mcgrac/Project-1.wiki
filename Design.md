@@ -67,7 +67,8 @@ The gameplay of this recreation is designed to be faithful to the original *Supe
 ### Core Mechanics:
 - **Movement:** The player can control Mario’s movement using the keybord. Mario moves left and right across the screen (A and D for moving backwards and forward), jumps (either press W or the Spacebar), and interacts with various objects in the environment (whenever their hitboxes collide).
 - **Jumping:** Jumping is a central mechanic. Players can control how high or far Mario jumps depending on how long the jump button is held. Different enemies and platforms require different jumping tactics. We should check if the jump key is being pressed and increase the jumping strength until the key is released or when the maximum jump strength is reached. The character has to increase hight while jumping.
-- **Power-ups:** Power-ups appear in blocks that Mario can hit from below, making them fall. Collecting certain items grants Mario enhanced abilities (like shooting fireballs).
+- **Power-ups:** Power-ups appear in blocks that Mario can hit from below, making them fall. Collecting certain items grants Mario enhanced abilities (like shooting fireballs). For controlling that we will asign and integer of "state" to mario, in which 0 is dead, 1 is little mario, 2 is big mario and 3 is power-up
+- **Map:** The design of the map is also a vital mechanic because of the genre of the game. For doing the map we will create an array of 1's and 0's in which 0 is no collision and 1 is collision.
   
 ### Events and Actions:
 - **Player Character Events:**
