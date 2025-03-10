@@ -25,7 +25,7 @@ Our prototype will only feature a plane level with floor, a background, mario hi
   - **Star:** Grants invincibility for a limited time.
   - **Coins:** Collecting 100 coins gives the player an extra life.
   
-- **Resolution of screen:
+- ## Resolution of screen:
 The resolution of the screen will be the same as the original NES (512x448 pixels) and every single block will be 16x16 pixels size.
 
 - **Enemies:**
