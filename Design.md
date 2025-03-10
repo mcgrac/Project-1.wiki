@@ -8,6 +8,9 @@ In the original *Super Mario Bros 1*, just in like many other games from the sag
 ### Background Storyline:
 The game takes place in the Mushroom Kingdom, a peaceful land that is suddenly thrown into chaos when Bowser and his minions invade and capture Princess Peach. Mario, our main character, hero and also the kingdom's plumber, tries relentlessly to save the princess. Each world consists of several levels, culminating in a confrontation with one of Bowser's minions or a major boss. At the end of the game, Mario confronts Bowser in a climactic battle, aiming to free Princess Peach and restore peace to the kingdom.
 
+- ## Resolution of screen:
+The resolution of the screen will be the same as the original NES (512x448 pixels) and every single block will be 16x16 pixels size.
+
 ## Analysis of Each Level
 The levels in this game are designed to be progressively more challenging, with each new world introducing new obstacles, enemies, and mechanics. Our game recreation will include a level from begining to end starring the most basic, iconic and memorable blocks, enemies and power-ups. Below is a breakdown of each key level feature:
 
@@ -24,9 +27,6 @@ Our prototype will only feature a plane level with floor, a background, mario hi
   - **Fire Flower:** Enables Mario to shoot fireballs to attack enemies.
   - **Star:** Grants invincibility for a limited time.
   - **Coins:** Collecting 100 coins gives the player an extra life.
-  
-- ## Resolution of screen:
-The resolution of the screen will be the same as the original NES (512x448 pixels) and every single block will be 16x16 pixels size.
 
 - **Enemies:**
   - **Goomba:** Simple enemy that moves forward and can be jumped on. It looks like an angry little mushroom with roundish feet. (will be present in our game protoype). We have to implement a movement function that allows him to move on a loop without jumping off the edges and keep the walking animation (which would be changing every couple frames between the two sprites Goomba has). Then we have to add a bool variable that constantly checks if he is alive, if at some moment it changes to 0 (which means he died), the class itself should be destroyed to clear some memory and in the destructor we should add the dying animation).
