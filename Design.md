@@ -6,13 +6,13 @@
 In the original *Super Mario Bros 1*, just in like many other games from the saga, players will follow the storyline of Mario's journey to rescue Princess Peach, who has been kidnapped by the villainous Bowser. The narrative is structured around Mario's traversal through various themed worlds, each with multiple levels old platformer styled, and full of enemies that have become classics of the franchise (goomba, troopa, bullet bill...). The story unfolds as Mario ventures through each world, fighting enemies, overcoming obstacles, and collecting power-ups in a race to reach the castle where Princess Peach is held captive, ending each level in the iconic flag scene.
 
 ### Background Storyline:
-The game takes place in the Mushroom Kingdom, a peaceful land that is suddenly thrown into chaos when Bowser and his minions invade and capture Princess Peach. Mario, our main character, hero and also the kingdom's plumber, tries relentlessly to save the princess. Each world consists of several levels, culminating in a confrontation with one of Bowser's minions or a major boss. At the end of the game, Mario confronts Bowser in a climactic battle, aiming to free Princess Peach and restore peace to the kingdom.
+The game is set in the Mushroom Kingdom, a peaceful land that is suddenly thrown into chaos when Bowser and his minions invade and capture Princess Peach. Mario, our main character, hero, and also the kingdom's plumber, tries relentlessly to save the princess. Each world consists of several levels, culminating in a confrontation with one of Bowser's minions or a major boss. At the end of the game, Mario faces Bowser in a climactic battle, aiming to rescue Princess Peach and restore peace to the kingdom.
 
 - ## Resolution of screen:
 The resolution of the screen will be the same as the original NES (512x448 pixels) and every single block will be 16x16 pixels size.
 
 ## Analysis of Each Level
-The levels in this game are designed to be progressively more challenging, with each new world introducing new obstacles, enemies, and mechanics. Our game recreation will include a level from begining to end starring the most basic, iconic and memorable blocks, enemies and power-ups. Below is a breakdown of each key level feature:
+The levels in this game are designed to be progressively more challenging, with each new world introducing new obstacles, enemies, and mechanics. Our game recreation will include a level from beginning to end, starring the most basic, iconic, and memorable blocks, enemies, and power-ups. Below is a breakdown of each key level feature:
 
 ### Difficulty:
 - **Early Levels (World 1-1, 1-2, etc.):** These levels serve as the introduction to the game, focusing on basic mechanics like jumping, running, and collecting coins. Difficulty is low, with few obstacles or enemies. Players are encouraged to learn how the game works.
@@ -43,7 +43,7 @@ Our prototype will only feature a plane level with floor, a background, mario hi
 
   
 - **Bosses:**
-  - **Koopa King or Bowser:** The final boss, who Mario must defeat by avoiding fireballs and jumping over pits in the forth level of the 8th world. At every 4th stage, the first seven times, the player will encounter another enemy dressed up as bowser (goomba, koopa, spiny, hammer brothers, lakitu...), and it will be progressively more difficult, having the last two stages spawn hammers in addition to the fire balls all the other versions throw at mario. There are several ways to defeating the koopa king. Either by breaking the bridge and making him fall or by throwing fire balls at him.
+  - **Koopa King or Bowser:** The final boss whom Mario must defeat by avoiding fireballs and jumping over pits in the fourth level of the eighth world. At every fourth stage, for the first seven times, the player will encounter another enemy dressed as Bowser ( Goomba , Koopa , Spiny , Hammer Brothers , Lakitu ...), and it will progressively become more difficult, with the last two stages spawning hammers in addition to the fireballs that all the other versions throw at Mario . There are several ways to defeat the Koopa King: either by breaking the bridge and making him fall or by throwing fireballs at him.
 
 - **Other Characters:**
   - **Luigi:** 
