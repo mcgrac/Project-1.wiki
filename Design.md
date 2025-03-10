@@ -25,6 +25,9 @@ Our prototype will only feature a plane level with floor, a background, mario hi
   - **Star:** Grants invincibility for a limited time.
   - **Coins:** Collecting 100 coins gives the player an extra life.
   
+- **Resolution of screen:**
+The resolution of the screen will be the same as the original NES (512x448 pixels) and every single block will be 16x16 pixels size.
+
 - **Enemies:**
   - **Goomba:** Simple enemy that moves forward and can be jumped on. It looks like an angry little mushroom with roundish feet. (will be present in our game protoype). We have to implement a movement function that allows him to move on a loop without jumping off the edges and keep the walking animation (which would be changing every couple frames between the two sprites Goomba has). Then we have to add a bool variable that constantly checks if he is alive, if at some moment it changes to 0 (which means he died), the class itself should be destroyed to clear some memory and in the destructor we should add the dying animation).
   - **Koopa Troopa:** Moves in a pattern and can be jumped on or attacked with fireballs. When jumped on top, they hide in their shell and can be used as a projectile. Leaving them in that state will make them respawn.
